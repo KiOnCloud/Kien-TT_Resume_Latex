@@ -85,7 +85,7 @@
 \vspace{0.5cm}
 
 \section*{About Me}
-Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-native, serverless systems with .NET and Angular on AWS \& GCP, across EdTech and MedTech. AWS Certified Solutions Architect -- Professional who owns features end-to-end, from UI to infrastructure, including a real-time, event-driven platform serving 50k+ devices. Sub-lead of the company's applied-AI group, building AI agent kits on Claude Code and DeepSeek that automate testing and engineering workflows across departments.
+Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-native, serverless systems with .NET and Angular on AWS \& GCP, across EdTech and MedTech. AWS Certified Solutions Architect -- Professional who owns features end-to-end, from UI to infrastructure, including a real-time, event-driven platform supporting 500k+ devices. Dev lead of a 7-person product team and sub-lead of the company's applied-AI group, building AI agent kits on Claude Code and DeepSeek that automate testing and engineering workflows across departments.
 
 \section*{Key Skills}
 
@@ -93,11 +93,11 @@ Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-nat
 \raggedright
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item \textbf{Programming:} TypeScript, C\#, Python.
-    \item \textbf{Frameworks:} .NET Core, Angular.
+    \item \textbf{Frameworks:} .NET Core, NestJS, Angular.
     \item \textbf{Cloud Engineering:} AWS, GCP, Firebase, Google Workspace.
     \item \textbf{Database:} Oracle, MySQL, DynamoDB, Aurora.
     \item \textbf{DevOps \& IaC:} AWS CDK, CloudFormation, Terraform, Docker, CI/CD pipeline setup.
-    \item \textbf{Testing:} Jest, xUnit, Selenium.
+    \item \textbf{Testing:} Jest, xUnit.
     \item \textbf{AI Tooling:} Claude Code, Mausbot, DeepSeek harness.
 \end{itemize}
 \end{multicols}
@@ -106,21 +106,35 @@ Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-nat
 
 \experienceitem{CARE CONNECT VIETNAM}{Mar 2023 - Present}{Full-stack Developer}{}
 
-Owned features end-to-end on a serverless AWS stack: UI design and front-end performance optimization, backend services, and project bootstrapping with \textbf{AWS CDK}, \textbf{CloudFormation} and \textbf{Docker}.
+Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design and front-end performance optimization, backend services, and project bootstrapping with \textbf{AWS CDK}, \textbf{CloudFormation} and \textbf{Docker}.
 
 \vspace{0.15cm}
 
-\underline{Real-time System Architecture} (C\#, TypeScript, .NET Core, Firebase Realtime Database, AWS ECS)
+\underline{Workspace Booking Platform} -- Dev Lead, team of 7 (NestJS, Angular, DynamoDB, AWS Fargate, AWS CDK)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the real-time messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, achieving a \textbf{10x reduction in AWS monthly costs} versus the AWS-native alternatives.
-    \item Built a \textbf{Real-time Data Synchronization System} serving \textbf{50k+ devices}, combining \textbf{Firebase Realtime Database} and \textbf{AWS ECS} for scalable Pub/Sub messaging and low-latency broadcasting.
-    \item Developed message-handling logic that broadcasts data updates to all active users with sub-second latency.
+    \item Lead a \textbf{7-person team} (4 developers, 2 testers, 1 designer) building an office workspace-booking platform, owning task breakdown, estimation and spec clarification while serving as a backend developer.
+    \item Bootstrapped the codebase and delivery pipeline with \textbf{AWS CDK}, and built the core booking feature on \textbf{NestJS}, \textbf{DynamoDB} and serverless \textbf{AWS Fargate}.
+    \item Set up an \textbf{AI-native workflow} from day one: shared project docs and agent support for Claude Code, Codex and Antigravity, local project skills that keep docs up to date, and hooks that enforce project rules.
 \end{itemize}
 
-\underline{Serverless Workflow Orchestration} (C\#, TypeScript, AWS Step Functions, Lambda, S3, Oracle)
+\underline{AI Enablement \& Engineering Automation} -- Core Member \& Sub-lead (Claude Code, Mausbot, DeepSeek harness)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Engineered a request-driven processing engine using \textbf{AWS Step Functions} to orchestrate multi-stage business logic and complex data extractions from \textbf{Oracle DB}.
-    \item Automated the transformation and delivery of processed results into \textbf{Amazon S3}, providing structured data to power \textbf{analytical dashboards (charts, tables)} for business analysts, leading to a \textbf{400\% increase in analytics coverage}.
+    \item Led AI adoption across the IT team by example, as an early adopter of coding agents and sub-lead of the internal applied-AI group: \textbf{100\% of developers} now use AI tools, \textbf{78\%} use them regularly, and \textbf{20\%} delegate over 85\% of their workflow to AI.
+    \item Built \textbf{2 internal kits}: a testing kit that supports testers with test automation, now in closed beta with the QA team, and a Windows app that automates testing of WinForms applications.
+    \item Introduced \textbf{AI-generated unit tests} (xUnit, Jest) across project codebases.
+\end{itemize}
+
+\underline{Real-time System Architecture} (C\#, TypeScript, .NET Core, Angular, Firebase Realtime Database, AWS ECS)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+    \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the real-time messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, achieving a \textbf{10x reduction in AWS monthly costs} versus the AWS-native alternatives.
+    \item Built the \textbf{real-time synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
+    \item Designed a \textbf{notify-then-fetch} flow in which clients subscribe to channels and receive lightweight push notifications that trigger data fetches, keeping updates sub-second for all active users.
+\end{itemize}
+
+\underline{Serverless Workflow Orchestration} (C\#, TypeScript, Angular, AWS Step Functions, Lambda, S3, Oracle)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+    \item Engineered a request-driven \textbf{big-data processing pipeline} using \textbf{AWS Step Functions} to orchestrate multi-stage business logic over office records and billing data extracted from \textbf{Oracle DB}.
+    \item Automated the transformation and delivery of processed results into \textbf{Amazon S3} and contributed to the \textbf{Angular dashboards (charts, tables)} that present them to business analysts, leading to a \textbf{400\% increase in analytics coverage}.
     \item Optimized workflow performance, reducing end-to-end processing latency by \textbf{2.5x} through efficient state machine design.
 \end{itemize}
 
@@ -131,26 +145,9 @@ Owned features end-to-end on a serverless AWS stack: UI design and front-end per
     \item Designed an \textbf{event-driven migration pipeline} to automatically move class recordings from Google Drive to \textbf{Amazon S3}, removing repetitive manual re-uploads and cutting data-transfer costs and rate-limit failures from direct Drive share-link access.
 \end{itemize}
 
-\underline{AI Enablement \& Engineering Automation} (Claude Code, Mausbot, DeepSeek harness)
-\begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Core member and sub-lead of the internal applied-AI group, researching and building \textbf{AI agent kits} that serve multiple departments and raise IT team productivity.
-    \item Driving automation across the engineering workflow, starting with \textbf{automated testing}.
-\end{itemize}
-
-\vspace{0.3cm}
-
-\experienceitem{FREELANCE SOFTWARE DEVELOPER}{May 2024 - Present}{Self-Employed / Independent Contractor}{}
-
-\underline{Full-Stack Web Solutions} (TypeScript, PHP, React, WordPress)
-\begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Delivered 10+ web applications with \textbf{90+ Lighthouse scores} through SEO and front-end performance optimization.
-    \item Developed custom automation tools and integrated third-party APIs (Payment Gateways, CRM) to streamline client operations.
-    \item Managed the full SDLC, from architectural consulting and technical scoping to automated deployment and long-term maintenance.
-\end{itemize}
-
 \section*{Education \& Certifications}
 
-\textbf{Bachelor of Information Technology} \hfill \textit{2018 - 2023}\
+\textbf{Bachelor of Information Technology} \hfill \textit{2018 - 2023}\\
 Ho Chi Minh City University of Technology
 
 \vspace{0.2cm}
@@ -159,7 +156,8 @@ Ho Chi Minh City University of Technology
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item AWS Certified Solutions Architect - Professional (SAP-C02)
     \item AWS Certified Solutions Architect - Associate (SAA-C03)
-    \item AWS Certified Developer - Associate (DVA-C02)\end{itemize}
+    \item AWS Certified Developer - Associate (DVA-C02)
+\end{itemize}
 
 \textbf{Languages:} Vietnamese, English \hfill \textbf{Interests:} Technology trends, AI, music, floral arrangement, traveling
 
