@@ -53,7 +53,8 @@
 % Keeps a project heading and its bullets on the same page
 \newenvironment{projectblock}
 {\par\noindent\begin{minipage}{\linewidth}}
-{\end{minipage}\par}
+{\end{minipage}\par\vspace{6pt}}
+\setlist[itemize]{topsep=3pt}
 
 \begin{document}
 
@@ -116,7 +117,7 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \vspace{0.15cm}
 
 \begin{projectblock}
-\underline{Workspace Booking Platform} -- Dev Lead, team of 7 (NestJS, Angular, DynamoDB, AWS Fargate, AWS CDK)
+\underline{Workspace Booking Platform} -- Dev Lead, team of 7 (NestJS, Angular, DynamoDB, Fargate, CDK)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Lead a \textbf{7-person team} (4 developers, 2 testers, 1 designer) building an office workspace-booking platform, owning task breakdown, estimation and spec clarification while serving as a backend developer.
     \item Bootstrapped the codebase and delivery pipeline with \textbf{AWS CDK}, and built the core booking feature on \textbf{NestJS}, \textbf{DynamoDB} and serverless \textbf{AWS Fargate}.
@@ -125,7 +126,7 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \end{projectblock}
 
 \begin{projectblock}
-\underline{AI Enablement \& Engineering Automation} -- Core Member \& Sub-lead (Claude Code, Mausbot, DeepSeek harness)
+\underline{AI Enablement \& Engineering Automation} -- Sub-lead (Claude Code, Mausbot, DeepSeek)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Led AI adoption across the IT team by example, as an early adopter of coding agents and sub-lead of the internal applied-AI group: \textbf{100\% of developers} now use AI tools, \textbf{78\%} use them regularly, and \textbf{20\%} delegate over 85\% of their workflow to AI.
     \item Built \textbf{2 internal kits}: a testing kit that supports testers with test automation, now in closed beta with the QA team, and a Windows app that automates testing of WinForms applications.
@@ -134,7 +135,7 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \end{projectblock}
 
 \begin{projectblock}
-\underline{Real-time System Architecture} (C\#, TypeScript, .NET Core, Angular, Firebase Realtime Database, AWS ECS)
+\underline{Real-time System Architecture} (C\#, .NET Core, Angular, Firebase Realtime Database, ECS)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the real-time messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, achieving a \textbf{10x reduction in AWS monthly costs} versus the AWS-native alternatives.
     \item Built the \textbf{real-time synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
@@ -152,7 +153,7 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \end{projectblock}
 
 \begin{projectblock}
-\underline{EdTech Integration: Google Workspace \& GCP} (GCP, Google Workspace, Meet API, AWS S3, SQS, CloudWatch, ECS, Event-driven Architecture)
+\underline{EdTech Integration: Google Workspace \& GCP} (GCP, Google Workspace, Meet API, S3, SQS, ECS)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Researched, proposed, and led end-to-end integration of \textbf{Google Workspace} into the internal system via \textbf{GCP} and the \textbf{Meet API}, serving \textbf{300+ users} (students, faculty, and staff) for an expanding college e-learning platform.
     \item Built a semi-automatic \textbf{attendance and student management} workflow on top of Meet API, eliminating manual roll-call and reducing administrative overhead.
