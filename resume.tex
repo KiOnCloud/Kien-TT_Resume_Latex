@@ -50,6 +50,11 @@
     \textbf{#3} \hfill #4
 }
 
+% Keeps a project heading and its bullets on the same page
+\newenvironment{projectblock}
+{\par\noindent\begin{minipage}{\linewidth}}
+{\end{minipage}\par}
+
 \begin{document}
 
 % Header with photo and name in same row
@@ -110,40 +115,50 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 
 \vspace{0.15cm}
 
+\begin{projectblock}
 \underline{Workspace Booking Platform} -- Dev Lead, team of 7 (NestJS, Angular, DynamoDB, AWS Fargate, AWS CDK)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Lead a \textbf{7-person team} (4 developers, 2 testers, 1 designer) building an office workspace-booking platform, owning task breakdown, estimation and spec clarification while serving as a backend developer.
     \item Bootstrapped the codebase and delivery pipeline with \textbf{AWS CDK}, and built the core booking feature on \textbf{NestJS}, \textbf{DynamoDB} and serverless \textbf{AWS Fargate}.
     \item Set up an \textbf{AI-native workflow} from day one: shared project docs and agent support for Claude Code, Codex and Antigravity, local project skills that keep docs up to date, and hooks that enforce project rules.
 \end{itemize}
+\end{projectblock}
 
+\begin{projectblock}
 \underline{AI Enablement \& Engineering Automation} -- Core Member \& Sub-lead (Claude Code, Mausbot, DeepSeek harness)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Led AI adoption across the IT team by example, as an early adopter of coding agents and sub-lead of the internal applied-AI group: \textbf{100\% of developers} now use AI tools, \textbf{78\%} use them regularly, and \textbf{20\%} delegate over 85\% of their workflow to AI.
     \item Built \textbf{2 internal kits}: a testing kit that supports testers with test automation, now in closed beta with the QA team, and a Windows app that automates testing of WinForms applications.
     \item Introduced \textbf{AI-generated unit tests} (xUnit, Jest) across project codebases.
 \end{itemize}
+\end{projectblock}
 
+\begin{projectblock}
 \underline{Real-time System Architecture} (C\#, TypeScript, .NET Core, Angular, Firebase Realtime Database, AWS ECS)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the real-time messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, achieving a \textbf{10x reduction in AWS monthly costs} versus the AWS-native alternatives.
     \item Built the \textbf{real-time synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
     \item Designed a \textbf{notify-then-fetch} flow in which clients subscribe to channels and receive lightweight push notifications that trigger data fetches, keeping updates sub-second for all active users.
 \end{itemize}
+\end{projectblock}
 
+\begin{projectblock}
 \underline{Serverless Workflow Orchestration} (C\#, TypeScript, Angular, AWS Step Functions, Lambda, S3, Oracle)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Engineered a request-driven \textbf{big-data processing pipeline} using \textbf{AWS Step Functions} to orchestrate multi-stage business logic over office records and billing data extracted from \textbf{Oracle DB}.
     \item Automated the transformation and delivery of processed results into \textbf{Amazon S3} and contributed to the \textbf{Angular dashboards (charts, tables)} that present them to business analysts, leading to a \textbf{400\% increase in analytics coverage}.
     \item Optimized workflow performance, reducing end-to-end processing latency by \textbf{2.5x} through efficient state machine design.
 \end{itemize}
+\end{projectblock}
 
+\begin{projectblock}
 \underline{EdTech Integration: Google Workspace \& GCP} (GCP, Google Workspace, Meet API, AWS S3, SQS, CloudWatch, ECS, Event-driven Architecture)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Researched, proposed, and led end-to-end integration of \textbf{Google Workspace} into the internal system via \textbf{GCP} and the \textbf{Meet API}, serving \textbf{300+ users} (students, faculty, and staff) for an expanding college e-learning platform.
     \item Built a semi-automatic \textbf{attendance and student management} workflow on top of Meet API, eliminating manual roll-call and reducing administrative overhead.
     \item Designed an \textbf{event-driven migration pipeline} to automatically move class recordings from Google Drive to \textbf{Amazon S3}, removing repetitive manual re-uploads and cutting data-transfer costs and rate-limit failures from direct Drive share-link access.
 \end{itemize}
+\end{projectblock}
 
 \section*{Education \& Certifications}
 
