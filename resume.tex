@@ -138,7 +138,7 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \begin{projectblock}
 \underline{Near-real-time System Architecture} (C\#, .NET Core, Angular, Firebase Realtime Database, ECS)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the client messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, at an estimated \textbf{10x lower monthly cost} than the AWS-native alternatives.
+    \item Evaluated \textbf{AWS AppSync}, \textbf{AWS IoT Core} and a self-hosted MQTT broker or real-time gateway for the client messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, at an estimated \textbf{10x lower monthly cost} than the AWS-native alternatives.
     \item Built the \textbf{data synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
     \item Designed a \textbf{notify-then-fetch} flow in which clients subscribe to channels and receive lightweight push notifications that trigger data fetches, so every active client stays current without streaming full payloads.
 \end{itemize}
