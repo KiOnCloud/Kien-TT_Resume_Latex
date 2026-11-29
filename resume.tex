@@ -92,7 +92,7 @@
 \vspace{0.3cm}
 
 \section*{About Me}
-Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-native, serverless systems with .NET and Angular on AWS \& GCP, across EdTech and MedTech. AWS Certified Solutions Architect -- Professional who owns features end-to-end, from UI to infrastructure, including a real-time, event-driven platform supporting 500k+ devices. Dev lead of a 7-person product team and sub-lead of the company's applied-AI group, building AI agent kits on Claude Code and DeepSeek that automate testing and engineering workflows across departments.
+Full-stack Engineer and applied-AI practitioner with 3+ years building cloud-native, serverless systems with .NET and Angular on AWS \& GCP, across EdTech and MedTech. AWS Certified Solutions Architect -- Professional who owns features end-to-end, from UI to infrastructure, including a near-real-time, event-driven platform supporting 500k+ devices. Dev lead of a 7-person product team and sub-lead of the company's applied-AI group, building AI agent kits on Claude Code and DeepSeek that automate testing and engineering workflows across departments.
 
 \section*{Key Skills}
 
@@ -136,11 +136,11 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \end{projectblock}
 
 \begin{projectblock}
-\underline{Real-time System Architecture} (C\#, .NET Core, Angular, Firebase Realtime Database, ECS)
+\underline{Near-real-time System Architecture} (C\#, .NET Core, Angular, Firebase Realtime Database, ECS)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-    \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the real-time messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, achieving a \textbf{10x reduction in AWS monthly costs} versus the AWS-native alternatives.
-    \item Built the \textbf{real-time synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
-    \item Designed a \textbf{notify-then-fetch} flow in which clients subscribe to channels and receive lightweight push notifications that trigger data fetches, keeping updates sub-second for all active users.
+    \item Evaluated \textbf{AWS AppSync} and \textbf{AWS IoT Core} for the client messaging layer, and proposed \textbf{Firebase Realtime Database} instead for its lower implementation effort and running cost, at an estimated \textbf{10x lower monthly cost} than the AWS-native alternatives.
+    \item Built the \textbf{data synchronization layer} of a near-real-time Angular monitoring app that lets nursing-home staff track residents' health metrics and schedules, supporting \textbf{500k+ devices} on \textbf{Firebase Realtime Database} and \textbf{AWS ECS}.
+    \item Designed a \textbf{notify-then-fetch} flow in which clients subscribe to channels and receive lightweight push notifications that trigger data fetches, so every active client stays current without streaming full payloads.
 \end{itemize}
 \end{projectblock}
 
@@ -148,8 +148,8 @@ Owned features end-to-end on a serverless AWS stack: \textbf{Angular} UI design 
 \underline{Serverless Workflow Orchestration} (C\#, TypeScript, Angular, AWS Step Functions, Lambda, S3, Oracle)
 \begin{itemize}[leftmargin=*,itemsep=2pt]
     \item Engineered a request-driven \textbf{big-data processing pipeline} using \textbf{AWS Step Functions} to orchestrate multi-stage business logic over office records and billing data extracted from \textbf{Oracle DB}.
-    \item Automated the transformation and delivery of processed results into \textbf{Amazon S3} and contributed to the \textbf{Angular dashboards (charts, tables)} that present them to business analysts, leading to a \textbf{400\% increase in analytics coverage}.
-    \item Optimized workflow performance, reducing end-to-end processing latency by \textbf{2.5x} through efficient state machine design.
+    \item Automated the transformation and delivery of processed results into \textbf{Amazon S3} and contributed to the \textbf{Angular dashboards (charts, tables)} that present them to business analysts.
+    \item Optimized the legacy processing code, cutting passes over the data from 11 to 2, and partitioned the workload into smaller parallel segments across \textbf{Step Functions} and \textbf{Lambda}, making processing \textbf{2.5x faster} and raising record-processing capacity \textbf{4x}.
 \end{itemize}
 \end{projectblock}
 
